@@ -1,5 +1,7 @@
 # SpendGuard x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-spendguard-x402-9c5b1811/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-spendguard-x402-9c5b1811)
+
 Deterministic sub-5ms **AI Agent Wallet, x402 Budget, EIP-3009 Authorization, ERC-20 Allowance & Retry-Loop Policy Firewall** via x402 (`$0.002–$0.003` Base USDC), Streamable HTTP MCP, and zero-network CLI.
 
 ## Links
