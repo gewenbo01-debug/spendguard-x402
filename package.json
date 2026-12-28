@@ -1,0 +1,31 @@
+{
+  "name": "spendguard-x402",
+  "version": "1.0.0",
+  "description": "Deterministic sub-5ms AI Agent Wallet, x402 Budget, EIP-3009 Authorization, ERC-20 Allowance & Loop-Cap Policy Firewall via x402 ($0.002 Base USDC), MCP & zero-network CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "spendguard-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "x402",
+    "eip-3009",
+    "erc20-allowance",
+    "agent-wallet",
+    "spend-limit",
+    "budget-guard",
+    "permit2",
+    "base-usdc",
+    "mcp",
+    "ai-agent-security"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

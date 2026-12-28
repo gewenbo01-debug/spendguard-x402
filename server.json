@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/spendguard-x402",
+  "description": "AI Agent Wallet, x402 Budget, EIP-3009 TTL & ERC-20 Allowance Policy Firewall ($0.002).",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/spendguard-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spendguard.psyverse.fun/mcp"
+    }
+  ]
+}
